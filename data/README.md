@@ -1,0 +1,1 @@
+This folder stores input and output datasets for the Perez GHI estimation model.
